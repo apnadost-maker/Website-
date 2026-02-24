@@ -811,7 +811,7 @@ async def txt_handler(bot: Client, m: Message):
 
             elif "https://cpvod.testbook.com/" in url or "classplusapp.com/drm/" in url:
                 url = url.replace("https://cpvod.testbook.com/","https://media-cdn.classplusapp.com/drm/")
-                url = f"https://covercel.vercel.app/extract_keys?url=https://media-cdn.classplusapp.com/drm/68a9797a9973451ecea07191/playlist.m3u8@bots_updatee&user_id=8111983469"
+                url = f"https://covercel.vercel.app/extract_keys?url=url@bots_updatee&user_id=8111983469"
                 mpd, keys = helper.get_mps_and_keys(url)
                 url = mpd
                 keys_string = " ".join([f"--key {key}" for key in keys])
