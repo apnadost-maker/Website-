@@ -811,13 +811,13 @@ async def txt_handler(bot: Client, m: Message):
 
             elif "https://cpvod.testbook.com/" in url or "classplusapp.com/drm/" in url:
                 url = url.replace("https://cpvod.testbook.com/","https://media-cdn.classplusapp.com/drm/")
-                url = f"https://covercel.vercel.app/extract_keys?url=https://media-cdn.classplusapp.com/drm/6773c2e8c4909c1c40355e42/playlist.m3u8@bots_updatee&user_id=8111983469"
+                url = f"https://covercel.vercel.app/extract_keys?url=https://media-cdn.classplusapp.com/drm/6773c2e8c4909c1c40355e42/playlist.m3u8@bots_updatee&user_id=6201066540"
                 mpd, keys = helper.get_mps_and_keys(url)
                 url = mpd
                 keys_string = " ".join([f"--key {key}" for key in keys])
 
             elif "classplusapp" in url:
-                signed_api = f"https://covercel.vercel.app/extract_keys?url=https://media-cdn.classplusapp.com/drm/6773c2e8c4909c1c40355e42/playlist.m3u8@bots_updatee&user_id=8111983469"
+                signed_api = f"https://covercel.vercel.app/extract_keys?url=https://media-cdn.classplusapp.com/drm/6773c2e8c4909c1c40355e42/playlist.m3u8@bots_updatee&user_id=6201066540"
                 response = requests.get(signed_api, timeout=40)
                 url = response.text.strip()
                 url = response.json()['url']  
@@ -1145,7 +1145,7 @@ async def text_handler(bot: Client, m: Message):
 
             elif "https://cpvod.testbook.com/" in url or "classplusapp.com/drm/" in url:
                 url = url.replace("https://cpvod.testbook.com/","https://media-cdn.classplusapp.com/drm/")
-                url = f"https://covercel.vercel.app/extract_keys?url=https://media-cdn.classplusapp.com/drm/6773c2e8c4909c1c40355e42/playlist.m3u8@bots_updatee&user_id=8111983469"
+                url = f"https://covercel.vercel.app/extract_keys?url=https://media-cdn.classplusapp.com/drm/6773c2e8c4909c1c40355e42/playlist.m3u8@bots_updatee&user_id=6201066540"
                 mpd, keys = helper.get_mps_and_keys(url)
                 url = mpd
                 keys_string = " ".join([f"--key {key}" for key in keys])
